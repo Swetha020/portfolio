@@ -40,7 +40,7 @@ function App() {
                 <div className="card-body">
                   <div className="card-img">
                     <img
-                      src="/src/assets/project1.jpg"
+                      src="/project1.jpg"
                       alt=""
                       className="card-img image"
                     />
@@ -70,7 +70,7 @@ function App() {
                 <div className="card-body">
                   <div className="card-img">
                     <img
-                      src="/src/assets/project2.png"
+                      src="/project2.png"
                       alt=""
                       className="card-img image"
                     />

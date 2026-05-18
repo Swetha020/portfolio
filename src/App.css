@@ -76,7 +76,7 @@
 .introduction {
   position: relative;
   overflow: hidden;
-  /* background-image: url("/src/assets/waves-778873.svg"); */
+  /* background-image: url("/waves-778873.svg"); */
   padding: 3rem 5rem;
   text-align: left;
   /* opacity: 0; */
@@ -192,7 +192,7 @@
 }
 
 .wave-card {
-  background-image: url("src/assets/waves-778873.svg");
+  background-image: url("/waves-778873.svg");
   min-height: 500px;
 }
 
