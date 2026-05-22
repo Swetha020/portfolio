@@ -35,7 +35,7 @@ function App() {
           </p>
           <hr />
           <div className="row">
-            <div className="col-md-4">
+            <div className="col-12 col-md-4 m-2">
               <div className="card wave-card">
                 <div className="card-body">
                   <div className="card-img">
@@ -51,21 +51,27 @@ function App() {
                       Full-stack e-commerce management application for selling
                       furniture online
                     </p>
-                    <a href="https://github.com/Swetha020/major-project1-frontend.git" target="_blank" className="card-btn">
-                      View Code
-                    </a>
-                    <a
-                      href="https://major-project1-frontend-six.vercel.app/"
-                      target="_blank"
-                      className="card-btn"
-                    >
-                      Live Demo
-                    </a>
+                    <div className="btn-holder">
+                      <a
+                        href="https://github.com/Swetha020/major-project1-frontend.git"
+                        target="_blank"
+                        className="card-btn"
+                      >
+                        View Code
+                      </a>
+                      <a
+                        href="https://major-project1-frontend-six.vercel.app/"
+                        target="_blank"
+                        className="card-btn"
+                      >
+                        Live Demo
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div className="col-md-4">
+            <div className="col-12 col-md-4 m-2">
               <div className="card wave-card">
                 <div className="card-body">
                   <div className="card-img">
@@ -81,16 +87,22 @@ function App() {
                       CRM Management application to handle leads and lead
                       lifecyle.
                     </p>
-                    <a
-                      href="https://github.com/Swetha020/major-project2-frontend.git"
-                      target="_blank"
-                      className="card-btn"
-                    >
-                      View Code
-                    </a>
-                    <a href="https://major-project2-frontend.vercel.app/" target="_blank" className="card-btn">
-                      Live Demo
-                    </a>
+                    <div className="btn-holder">
+                      <a
+                        href="https://github.com/Swetha020/major-project2-frontend.git"
+                        target="_blank"
+                        className="card-btn"
+                      >
+                        View Code
+                      </a>
+                      <a
+                        href="https://major-project2-frontend.vercel.app/"
+                        target="_blank"
+                        className="card-btn"
+                      >
+                        Live Demo
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
@@ -105,7 +117,7 @@ function App() {
             </p>
             <hr />
             <div className="row">
-              <div className="col-4 tech-column">
+              <div className="col-12 col-md-4 tech-column">
                 <h3 className="tech-heading">Frontend</h3>
                 <ul className="tech-list">
                   <li>HTML5</li>
@@ -115,7 +127,7 @@ function App() {
                   <li>Bootstrap</li>
                 </ul>
               </div>
-              <div className="col-4 tech-column">
+              <div className="col-12 col-md-4 tech-column">
                 <h3 className="tech-heading">Backend</h3>
                 <ul className="tech-list">
                   <li>Node.js</li>
@@ -123,7 +135,7 @@ function App() {
                   <li>Spring Boot</li>
                 </ul>
               </div>
-              <div className="col-4">
+              <div className="col-12 col-md-4">
                 <h3 className="tech-heading">Database</h3>
                 <ul className="tech-list">
                   <li>MongoDB</li>
@@ -131,7 +143,7 @@ function App() {
                   <li>MySQL</li>
                 </ul>
               </div>
-              <div className="col-4 tech-column">
+              <div className="col-12 col-md-4 tech-column">
                 <h3 className="tech-heading">Tools and Platforms</h3>
                 <ul className="tech-list">
                   <li>Git</li>
@@ -141,7 +153,7 @@ function App() {
                   <li>Vercel</li>
                 </ul>
               </div>
-              <div className="col-4">
+              <div className="col-12 col-md-4">
                 <h3 className="tech-heading">Programming Languages</h3>
                 <ul className="tech-list">
                   <li>Java</li>
@@ -159,22 +171,18 @@ function App() {
           </p>
           <hr />
           <div className="row">
-            <div className="col-4 ">
+            <div className="col-12 col-md-4 ">
               <div className="card ">
                 <div className="card-body contact-card">
                   <h2>GitHub</h2>
                   <hr />
-                  <a
-                    href="https://github.com/Swetha02
-0"
-                    target="_blank"
-                  >
+                  <a href="https://github.com/Swetha020" target="_blank">
                     Follow me on GitHub
                   </a>
                 </div>
               </div>
             </div>
-            <div className="col-4 ">
+            <div className="col-12 col-md-4 ">
               <div className="card ">
                 <div className="card-body contact-card">
                   <h2>Email</h2>
@@ -183,7 +191,7 @@ function App() {
                 </div>
               </div>
             </div>
-            <div className="col-4 ">
+            <div className="col-12 col-md-4 ">
               <div className="card ">
                 <div className="card-body contact-card">
                   <h2>Resume</h2>

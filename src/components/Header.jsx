@@ -23,7 +23,7 @@ export default function Header() {
         <ul className="contact-list">
           <li className="contact-pills">
             <a href="mailto:swetha00200@gmail.com" className="links">
-              <i class="bi bi-envelope"></i> Email
+              <i className="bi bi-envelope"></i> <span>Email</span>
             </a>
           </li>
           <li className="contact-pills">
@@ -33,7 +33,7 @@ export default function Header() {
               target="_blank"
               className="links"
             >
-              <i class="bi bi-github"></i> Git Hub
+              <i className="bi bi-github"></i><span> Git Hub</span>
             </a>
           </li>
         </ul>
